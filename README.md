@@ -2,6 +2,8 @@
 
 A photo editor that runs in the browser and can change the words in a picture. You pick the old text, type the new text, and SwapShop erases the old letters and draws yours in the closest font, size, color, angle and light. It is for anyone who needs to fix a sign, poster or graphic when the original file is gone.
 
+**[Try it in your browser](https://2xdeveloper.github.io/swapshop/)**: click "Try a sample photo", then click the words on the sign.
+
 ![The same made-up shop wall before and after three edits](docs/before-after.jpg)
 
 *The sample picture that comes with the app. Two texts were changed and one line was erased.*
