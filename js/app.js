@@ -393,10 +393,11 @@ App.openImage = function (img, name, asLayer) {
   App.pending = null;
   UI.hideFloat();
   Doc.open(c, name);
-  App.fit();
   App.onDocChanged();
   if (App.tool === 'crop') App.setTool('crop');
   else App.setTool('replace');
+  App.resize(); // on a phone the bars appear with the first photo, so the room for it is measured now
+  App.fit();
   // find every word in the background, so text can be picked with one click
   PageText.words = [];
   PageText.state = 'scanning';

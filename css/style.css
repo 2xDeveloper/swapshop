@@ -217,3 +217,22 @@ input[type=range]:hover::-webkit-slider-thumb { border-color: var(--accent2); }
   .tb span { display: none; }
   .tb { padding: 0 8px; }
 }
+
+/* Phone: the tools become a strip, the photo gets the full width and the settings move below it. */
+@media (max-width: 700px) {
+  body { height: 100dvh; }
+  #top, #options, #tools { overflow-x: auto; scrollbar-width: none; }
+  #top > *, #options > *, #tools > * { flex: none; }
+  .spacer { display: none; }
+  main { flex-direction: column; }
+  #tools { width: 100%; height: 50px; flex-direction: row; padding: 0 8px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .tsep { width: 1px; height: 26px; margin: 0 4px; }
+  #side { width: 100%; flex: 0 0 38%; overflow-y: auto; border-left: 0; border-top: 1px solid var(--line); }
+  #props, #layers, #layers-wrap { flex: none; height: auto; min-height: 0; overflow: visible; }
+  body.nodoc #options, body.nodoc #tools, body.nodoc #side { display: none; }
+  #empty { align-items: flex-start; padding: 14px; overflow-y: auto; }
+  .drop { padding: 24px 18px; }
+  .float { flex-wrap: wrap; justify-content: space-between; width: min(290px, calc(100% - 16px)); }
+  .float input { width: 100%; }
+  .card { width: calc(100vw - 28px); }
+}
